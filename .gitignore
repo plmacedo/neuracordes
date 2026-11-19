@@ -1,0 +1,11 @@
+# Ambiente virtual e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Configurações locais de IDE
+.idea/
+.vscode/

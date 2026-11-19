@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+torch
+mido
+python-rtmidi
+pyfluidsynth
