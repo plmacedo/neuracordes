@@ -9,7 +9,7 @@ try:
     print("Rótulos únicos antes do ajuste:", df.iloc[:, 0].unique())
 
     # Subtrai 1 de todos os rótulos para deslocar de (1, 2, 3, 4) para (0, 1, 2, 3)
-    # Se os seus rótulos forem exatamente 1, 2, 3, 4, isso resolve perfeitamente.
+    # ajuste deve estar em [0 1 2 3] para o funcionamento correto
     df.iloc[:, 0] = df.iloc[:, 0] - 1
 
     print("Rótulos únicos após o ajuste:", df.iloc[:, 0].unique())

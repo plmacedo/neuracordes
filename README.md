@@ -62,6 +62,14 @@ source .venv/bin/activate   # No Windows (PowerShell/CMD): .venv\Scripts\activat
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
+Para que o saída de audio funcione corretamente no Linux é necessário instalar:  
+`sudo apt install fluidsynth fluid-soundfont-gm`
+
+E copiar o seguinte programa para o diretório do projeto:
+
+`cp /usr/share/sounds/sf2/FluidR3_GM.sf2 ~/caminho_ate_o_projeto/neuracordes/`
+
+
 ## Como Executar
 
 ### Passo 1: Coletar os Dados de Gestos (`.csv`)

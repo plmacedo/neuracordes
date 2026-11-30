@@ -16,7 +16,8 @@ try:
 except ImportError:
     HAS_FLUIDSYNTH = False
 
-
+#       PARA EXECUTAR SEM GPU:
+# CUDA_VISIBLE_DEVICES="" python tocar_gestos.py
 # ==========================================
 # 1. Arquitetura da DNN
 # ==========================================

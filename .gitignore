@@ -9,3 +9,10 @@ __pycache__/
 # Configurações locais de IDE
 .idea/
 .vscode/
+
+#interface de som
+FluidR3_GM.sf2
+
+# rede neural treinada
+modelo_acordes.pth
+modelo_notas.pth
