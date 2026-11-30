@@ -103,8 +103,3 @@ python tocar_gestos.py
 - Mostre a **mão direita** para tocar a nota correspondente.
 - Adicione a **mão esquerda** com o gesto do acorde desejado para tocar o acorde sobre a nota ativa.
 - Pressione `q` para encerrar e liberar as notas ativas.
-
-## Próximos Ajustes Planejados
-- Refinar a separação entre gestos visualmente semelhantes (como `"4"` e `"5"`).
-- Aprimorar a estabilidade da detecção de mão esquerda/direita em diferentes ângulos e iluminações.
-- Ajustar parâmetros de latência, sensibilidade e mapeamento musical.
